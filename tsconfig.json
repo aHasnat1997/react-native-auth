@@ -3,15 +3,19 @@
   "compilerOptions": {
     "strict": true,
     "paths": {
-      "@/*": [
-        "./*"
-      ]
+      "@/*": ["./*"]
     }
   },
   "include": [
     "**/*.ts",
     "**/*.tsx",
     ".expo/types/**/*.ts",
-    "expo-env.d.ts"
+    "expo-env.d.ts",
+    "components/auth/EmailVerificationDialog.jsx",
+    "components/auth/MobileVerificationDialog.jsx",
+    "components/auth/RegisterBody.jsx",
+    "components/auth/RegisterStep1.jsx",
+    "components/auth/RegisterStep2.jsx",
+    "components/auth/RegisterStep3.jsx"
   ]
 }
